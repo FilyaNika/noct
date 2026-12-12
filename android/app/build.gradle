@@ -1,0 +1,4 @@
+plugins{id "com.android.application"}
+android{namespace "app.noct"
+compileSdk 34
+defaultConfig{applicationId "app.noct";minSdk 26;targetSdk 34;versionCode 1;versionName "0.2-beta"}}
